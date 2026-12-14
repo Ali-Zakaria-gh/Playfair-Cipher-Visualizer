@@ -1,5 +1,7 @@
 # Playfair Cipher Visualizer
 
+**Live Demo:** [https://ali-zakaria-gh.github.io/Playfair-Cipher-Visualizer/](https://ali-zakaria-gh.github.io/Playfair-Cipher-Visualizer/)
+
 An interactive, browser-based **Playfair Cipher Visualizer** built with pure HTML5, CSS3, and Vanilla JavaScript. Designed for Computer Security / Cryptography students and enthusiasts to explore how the classic 5×5 Playfair matrix transforms plaintext digraphs step by step.
 
 ---
